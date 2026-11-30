@@ -25,6 +25,9 @@
         -IMPORTANTE apagar y prender el docker de Sonarqube
     2.4 Luego hacemos un cicd para empaquetar la app con docker
     2.5 Desplegamos en Kubernetes
+        -Desplegamos en Kubernetes
+        -Agregamos namespace dev
+        -Agregamos Deploy y service
     2.6 Luego aplicamos helm y argocd
     2.7 Aplicamos metricas con grafana y prometheus
     2.8 more testing in ingles
