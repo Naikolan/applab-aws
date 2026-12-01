@@ -28,6 +28,7 @@
         -Desplegamos en Kubernetes
         -Agregamos namespace dev
         -Agregamos Deploy y service
+        -Agregamos en el readme el como funciona kubernetes
     2.6 Luego aplicamos helm y argocd
     2.7 Aplicamos metricas con grafana y prometheus
     2.8 more testing in ingles
