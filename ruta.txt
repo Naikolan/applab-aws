@@ -31,4 +31,6 @@
         -Agregamos en el readme el como funciona kubernetes
     2.6 Luego aplicamos helm y argocd
     2.7 Aplicamos metricas con grafana y prometheus
+        -user grafana: admin y 502AUM6CWvzq6T57mANT9cFyeBem4NCtdKapmmdS
+        -aun no partimos con prometheus
     2.8 more testing in ingles
